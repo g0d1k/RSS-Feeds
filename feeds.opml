@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>My Subscriptions</title>
+  </head>
+  <body>
+    <outline text="News" title="News">
+      <!-- Add this outline element -->
+      <outline 
+        type="rss" 
+        text="Fox News - World" 
+        title="Fox News - World" 
+        xmlUrl="https://moxie.foxnews.com/google-publisher/world.xml" 
+        htmlUrl="https://www.foxnews.com/world" />
+    </outline>
+  </body>
+</opml>
