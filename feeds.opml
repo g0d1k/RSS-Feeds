@@ -18,8 +18,8 @@
 
       <outline 
         type="rss" 
-        text="CloudLinux Blog" 
-        title="CloudLinux Blog" 
-        xmlUrl="https://www.fosslinux.com/feed" 
-        htmlUrl="https://www.fosslinux.com" />
+        text="It's FOSS Blog" 
+        title="it's FOSS Blog" 
+        xmlUrl="https://itsfoss.com/feed/" 
+        htmlUrl="https://itsfoss.com/" />
     </outline>
