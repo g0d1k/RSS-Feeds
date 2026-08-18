@@ -15,3 +15,11 @@
     </outline>
   </body>
 </opml>
+
+      <outline 
+        type="rss" 
+        text="CloudLinux Blog" 
+        title="CloudLinux Blog" 
+        xmlUrl="https://blog.cloudlinux.com/rss.xml" 
+        htmlUrl="https://blog.cloudlinux.com" />
+    </outline>
